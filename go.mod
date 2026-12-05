@@ -10,7 +10,7 @@ require (
 	github.com/crossplane/function-sdk-go v0.7.1
 	github.com/go-json-experiment/json v1.27.2
 	github.com/pkg/errors v0.9.1
-	github.com/stoewer/go-strcase v1.3.1
+	github.com/stoewer/go-strcase v1.4.0
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v3 v3.0.1
