@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/aymanbagabas/go-udiff v0.4.2
-	github.com/crossplane/crossplane-runtime/v2 v2.5.0
+	github.com/crossplane/crossplane-runtime/v2 v2.5.1
 	github.com/crossplane/crossplane/apis/v2 v2.5.0
 	github.com/crossplane/function-sdk-go v0.7.1
 	github.com/go-json-experiment/json v1.27.2
@@ -79,7 +79,7 @@ require (
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.54.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260921155816-b14227669459 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
 	google.golang.org/grpc v1.86.0 // indirect
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
